@@ -1,0 +1,39 @@
+# EpiSim - Archivo de configuracion de parametros
+# Formato: PARAMETRO,VALOR
+# Los rangos U(a,b) se especifican como dos columnas: PARAM_MIN,PARAM_MAX
+
+# ── Parametros fijos ──────────────────────────────────────────
+N_POBLACION,10000
+INFECTADOS_INIT,10
+DIAS,365
+N_SIMULACIONES,1000
+BASE_SEED,42
+
+# ── Parametros estocasticos (distribuciones uniformes) ────────
+# Tasa de contacto basico (contactos/dia): U(beta_min, beta_max_param)
+BETA_MIN,3.0
+BETA_MAX_PARAM,5.0
+
+# beta_max en formula floor(r * beta_max): maximo de contactos posibles
+# Valor 10 garantiza R0 ~ 2-5, tipico de enfermedades respiratorias
+BETA_MAX_FORMULA,10
+
+# Periodo de incubacion en dias: U(inc_min, inc_max)
+INC_MIN,2.0
+INC_MAX,5.0
+
+# Periodo infeccioso en dias: U(inf_min, inf_max)
+INF_MIN,7.0
+INF_MAX,14.0
+
+# Probabilidad de transmision por contacto: U(p_min, p_max)
+P_MIN,0.4
+P_MAX,0.6
+
+# Tasa de vacunacion (fraccion de poblacion): U(vac_min, vac_max)
+VAC_MIN,0.3
+VAC_MAX,0.7
+
+# Efectividad de la vacuna: U(efect_min, efect_max)
+EFECT_MIN,0.80
+EFECT_MAX,0.95

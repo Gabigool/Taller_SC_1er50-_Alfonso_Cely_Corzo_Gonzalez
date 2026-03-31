@@ -1,0 +1,12 @@
+# episim_config.csv
+# Archivo de configuracion de parametros para EpiSim
+# Cada fila define un escenario. La primera columna es el nombre del escenario.
+# Formato: nombre,N_poblacion,infectados_init,dias,n_simulaciones,base_seed,vacunacion
+#
+# vacunacion: 1 = con vacunacion, 0 = sin vacunacion
+
+nombre,N_poblacion,infectados_init,dias,n_simulaciones,base_seed,vacunacion
+escenario_base_vac,10000,10,365,1000,42,1
+escenario_base_novac,10000,10,365,1000,42,0
+escenario_alta_densidad,10000,50,365,100,99,1
+escenario_brote_rapido,10000,100,180,100,77,0

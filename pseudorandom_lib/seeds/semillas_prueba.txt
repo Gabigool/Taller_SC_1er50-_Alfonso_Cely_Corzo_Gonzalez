@@ -1,0 +1,37 @@
+# Archivo de semillas de prueba - pseudorandom_lib
+# Formato soportado:
+#   - Una semilla por linea
+#   - Separadas por comas
+#   - Separadas por espacios
+#   - Separadas por punto y coma
+#   - Lineas con # son comentarios y se ignoran
+
+# ── Semillas individuales ──────────────────────────────────────
+12345
+67890
+99999
+54321
+11111
+
+# ── Semillas en una misma linea separadas por comas ────────────
+13579, 24680, 11223
+
+# ── Separadas por espacios ─────────────────────────────────────
+44556 77889 10001
+
+# ── Separadas por punto y coma ─────────────────────────────────
+20002; 30003; 40004
+
+# ── Semillas grandes ───────────────────────────────────────────
+1773631134
+987654321
+314159265
+
+# ── Esta linea tiene un error para probar la validacion ────────
+# abc
+# -5
+
+# ── Semilla de 4 digitos valida para Cuadrados Medios ──────────
+1005
+2436
+7123

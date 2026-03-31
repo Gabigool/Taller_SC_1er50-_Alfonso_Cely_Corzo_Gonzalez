@@ -1,0 +1,13 @@
+seed,descripcion,experimento
+12345,semilla base clasica,experimento 1
+67890,semilla secundaria,experimento 1
+99999,semilla de prueba uniforme,experimento 2
+54321,semilla congruencial multiplicativo,experimento 2
+13579,semilla cuadrados medios,experimento 3
+24680,semilla congruencial aditivo,experimento 3
+1773631134,semilla principal del taller,experimento 4
+987654321,semilla grande de verificacion,experimento 4
+314159265,semilla basada en pi,experimento 5
+1005,semilla valida para cuadrados medios,experimento 5
+2436,semilla alternativa cuadrados medios,experimento 6
+7123,semilla de respaldo,experimento 6
